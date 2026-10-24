@@ -1,5 +1,5 @@
 <p align="center">
-  <img src="assets/project-icon.webp" alt="CarryOnPaper logo" width="192">
+  <img src="assets/project-icon.png" alt="CarryOnPaper logo" width="192">
 </p>
 
 # CarryOnPaper
